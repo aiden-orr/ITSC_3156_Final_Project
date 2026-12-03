@@ -8,12 +8,14 @@ statistics can be used to predict a golfer's average score per round
 in a future tournament using Linear Regression and Random Forest
 Regression.
 
-## Dataset
-- Source: [Kaggle PGA Tour Golf Data (2015-2022)](https://www.kaggle.com/datasets/robikscube/pga-tour-golf-data-20152022)
-- Original observations: 36,864
-- Final observations: 34,239
-- Unique golfers after preprocessing: 426
-- Prediction features: 7
+## Dataset Instructions
+
+1. Download the dataset from:
+   https://www.kaggle.com/datasets/robikscube/pga-tour-golf-data-20152022
+2. Extract the downloaded ZIP file.
+3. Place "ASA All PGA Raw Data - Tourn Level.csv" inside
+   the golf-score-prediction/data/ folder.
+4. Open golf_prediction.ipynb and run all cells.
 
 ## Technologies Used
 - Python
